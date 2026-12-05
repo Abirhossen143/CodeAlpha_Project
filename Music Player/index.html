@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Music Player</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+  <main class="player">
+    <header class="brand">
+      <span class="brand-icon" aria-hidden="true"><i class="fa-solid fa-music"></i></span>
+      <span>MY MUSIC</span>
+    </header>
+    <section class="track-info" aria-label="Current song">
+      <div class="album-art" aria-hidden="true"><span><i class="fa-solid fa-music"></i></span></div>
+      <div class="track-meta">
+        <p class="eyebrow">NOW PLAYING</p>
+        <h1 id="currentSong">Choose a song</h1>
+        <p class="subtitle">From your Music folder</p>
+      </div>
+    </section>
+    <audio id="audioPlayer" preload="metadata" hidden></audio>
+    <div class="controls">
+      <button id="shuffleButton" class="secondary-control" type="button" aria-label="Enable shuffle" aria-pressed="false" title="Shuffle"><i class="fa-solid fa-shuffle" aria-hidden="true"></i></button>
+      <button id="previousButton" class="secondary-control" type="button" aria-label="Previous song" title="Previous"><i class="fa-solid fa-backward-step" aria-hidden="true"></i></button>
+      <button id="playButton" class="play-button" type="button" aria-label="Play" title="Play"><i class="fa-solid fa-play" aria-hidden="true"></i></button>
+      <button id="nextButton" class="secondary-control" type="button" aria-label="Next song" title="Next"><i class="fa-solid fa-forward-step" aria-hidden="true"></i></button>
+    </div>
+    <div class="timeline">
+      <span id="currentTime">0:00</span>
+      <input id="seekBar" type="range" min="0" max="1000" value="0" aria-label="Track progress">
+      <span id="duration">0:00</span>
+    </div>
+    <label class="volume-label" for="volumeBar">VOLUME</label>
+    <input id="volumeBar" class="volume" type="range" min="0" max="1" step="0.01" value="0.75" aria-label="Volume">
+    <label for="songSelect">PLAYLIST</label>
+    <select id="songSelect" aria-label="Choose a song"></select>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

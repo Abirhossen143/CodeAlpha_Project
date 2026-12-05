@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">
+            <a href="/index.html" target="_parent">Gallery</a>
+        </div>
+        <div class="navbar-actions">
+            <button class="filter-btn" type="button" aria-expanded="false" aria-controls="filter-panel">
+                <span>Find images</span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="filter-panel" id="filter-panel" aria-label="Find images" hidden>
+        <form class="filter-form">
+            <label for="image-search">Search images</label>
+            <div class="filter-search-row">
+                <input id="image-search" name="query" type="search" placeholder="Try oceans, cities, or food" required>
+                <button type="submit">Search</button>
+            </div>
+        </form>
+        <p class="filter-suggestions">Popular searches</p>
+        <div class="filter-categories">
+            <button type="button" data-query="nature">Nature</button>
+            <button type="button" data-query="architecture">Architecture</button>
+            <button type="button" data-query="food">Food</button>
+            <button type="button" data-query="travel">Travel</button>
+            <button type="button" data-query="animals">Animals</button>
+            <button type="button" data-query="fashion">Fashion</button>
+        </div>
+    </section>
+
+    <script src="../script.js"></script>
+</body>
+</html>

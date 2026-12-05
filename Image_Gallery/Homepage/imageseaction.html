@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <main class="gallery-section">
+        <div id="image-gallery" class="image-gallery" aria-live="polite">
+            <p class="gallery-status">Loading images…</p>
+        </div>
+    </main>
+
+    <dialog class="image-viewer" id="image-viewer" aria-label="Image viewer">
+        <button class="viewer-close" type="button" aria-label="Close image viewer">&times;</button>
+        <figure class="viewer-figure">
+            <img class="viewer-image" alt="">
+            <figcaption class="viewer-caption"></figcaption>
+        </figure>
+        <div class="viewer-controls" role="group" aria-label="Image pagination">
+            <button class="viewer-nav viewer-previous" type="button" aria-label="Previous image">&#8249; Previous</button>
+            <span class="viewer-count" aria-live="polite"></span>
+            <button class="viewer-nav viewer-next" type="button" aria-label="Next image">Next &#8250;</button>
+        </div>
+    </dialog>
+
+    <script src="../Galleryimagepage/gallery.js"></script>
+</body>
+</html>
